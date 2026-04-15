@@ -1,0 +1,11 @@
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1776230506.519808227] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1776230506.522641130] [rosbag2_storage]: Opened database '/home/unitree/ros2_ws/artifacts/real_chain_20260415_132116/real_chain_20260415_132116_0.db3' for READ_WRITE.
+[INFO] [1776230506.524959972] [rosbag2_recorder]: Listening for topics...
+[INFO] [1776230506.526013183] [rosbag2_recorder]: Event publisher thread: Starting
+[INFO] [1776230506.530709813] [rosbag2_recorder]: Subscribed to topic '/livox/lidar'
+[INFO] [1776230506.538771552] [rosbag2_recorder]: Subscribed to topic '/elevation_mapping_node/elevation_map_raw'
+[INFO] [1776230506.539169258] [rosbag2_recorder]: Recording...
+[INFO] [1776230506.540121794] [rosbag2_recorder]: All requested topics are subscribed. Stopping discovery...
+[INFO] [1776230511.047110833] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1776230511.048576695] [rosbag2_recorder]: Event publisher thread: Exiting
+[INFO] [1776230511.048775484] [rosbag2_recorder]: Recording stopped

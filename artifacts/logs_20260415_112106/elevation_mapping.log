@@ -1,0 +1,116 @@
+[INFO] [1776223274.573627801] [elevation_mapping_node]: Initialized map with length: 20.0, resolution: 0.1, cells: 202
+[WARN] [1776223274.607133819] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223279.691312241] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223284.691503395] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223289.706750166] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223294.706851848] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223299.791491934] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223304.806760593] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223309.891568136] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223314.891616346] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223319.891759788] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223324.906547455] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223329.991445589] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223334.991498759] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223340.005830074] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223345.005896172] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223350.091437634] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223355.091478644] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223360.105880775] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223365.191627998] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223370.205853904] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223375.291279303] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223380.291544825] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223385.305567148] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223390.306018270] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223395.391477300] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223400.405719015] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223405.491324573] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223410.506460400] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223415.506509890] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223420.591491576] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223425.605543563] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223430.605991133] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223435.691309492] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223440.705856838] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223445.791266781] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223450.791472463] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223455.791628673] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223460.805952148] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223465.891546826] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223470.891722908] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223475.905504015] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223480.991478661] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223486.005852824] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223491.006276490] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223496.091532832] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223501.091536947] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223506.091608261] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223511.091654583] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223516.107074186] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223521.191460064] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223526.206652915] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223531.291436457] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223536.291624155] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223541.306652494] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223546.391409508] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223551.391427670] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223556.391468873] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223561.406357435] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223566.406370893] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223571.491801988] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223576.506121207] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223581.591620877] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223586.605737280] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223591.605841682] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223596.691796136] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223601.706146971] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223606.791422705] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223611.806149636] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223616.891503898] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223621.891784876] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223626.906013823] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223631.906254225] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223636.907165252] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223641.907348086] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223646.991390796] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223652.006897599] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223657.091620917] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223662.091663335] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223667.106389882] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223672.191639216] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223677.206059459] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223682.291296057] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223687.305613004] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223692.305657438] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223697.305841424] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223702.391402759] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223707.391567129] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223712.405592364] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223717.491379426] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223722.491402516] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223727.491402758] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223732.506038553] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223737.506285387] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223742.591500833] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223747.605804052] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223752.606010022] [elevation_mapping_node]: Frame 'odom' or 'livox_frame' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1776223757.691394141] [elevation_mapping_node]: Frame 'odom' or 'base_link' does not exist: "odom" passed to lookupTransform argument target_frame does not exist. 
+Loaded plugins are  min_filter smooth_filter near_base_height_filter positive_spike_filter positive_spike_filter inpainting erosion
+Traceback (most recent call last):
+  File "/home/unitree/ros2_ws/install/elevation_mapping_cupy/lib/elevation_mapping_cupy/elevation_mapping_node.py", line 7, in <module>
+    main()
+  File "/home/unitree/ros2_ws/install/elevation_mapping_cupy/local/lib/python3.10/dist-packages/elevation_mapping_cupy/elevation_mapping_node.py", line 980, in main
+    executor.spin()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 323, in spin
+    self.spin_once()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+    handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+    return next(self._cb_iter)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+    raise ExternalShutdownException()
+rclpy.executors.ExternalShutdownException
+[ros2run]: Process exited with failure 1

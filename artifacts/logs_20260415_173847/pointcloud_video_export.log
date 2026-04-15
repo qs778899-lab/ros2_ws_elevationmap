@@ -1,0 +1,3 @@
+[INFO] [1776245961.822869376] [rosbag2_storage]: Opened database '/home/unitree/ros2_ws/artifacts/real_chain_20260415_173847/real_chain_20260415_173847_0.db3' for READ_ONLY.
+Saved pointcloud video: /home/unitree/ros2_ws/artifacts/real_chain_20260415_173847_pointcloud.mp4
+Frames: 28, fps: 10.01, size: 960x960

@@ -1,0 +1,11 @@
+
+Files:             real_chain_20260415_131021_0.db3
+Bag size:          26.0 MiB
+Storage id:        sqlite3
+Duration:          3.879130968s
+Start:             Apr 15 2026 13:10:48.862188009 (1776229848.862188009)
+End:               Apr 15 2026 13:10:52.741318977 (1776229852.741318977)
+Messages:          54
+Topic information: Topic: /elevation_mapping_node/elevation_map_raw | Type: grid_map_msgs/msg/GridMap | Count: 24 | Serialization Format: cdr
+                   Topic: /livox/lidar | Type: sensor_msgs/msg/PointCloud2 | Count: 30 | Serialization Format: cdr
+

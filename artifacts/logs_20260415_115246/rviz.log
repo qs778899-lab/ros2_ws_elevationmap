@@ -1,0 +1,6 @@
+[INFO] [1776225201.014600792] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1776225201.014856998] [rviz2]: OpenGl version: 4.5 (GLSL 4.5)
+[INFO] [1776225201.771478230] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1776225209.349055011] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+The X11 connection broke: I/O error (code 1)
+X connection to :99 broken (explicit kill or server shutdown).

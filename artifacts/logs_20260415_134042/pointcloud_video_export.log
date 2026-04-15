@@ -1,0 +1,13 @@
+[INFO] [1776231681.895875164] [rosbag2_storage]: Opened database '/home/unitree/ros2_ws/artifacts/real_chain_20260415_134042/real_chain_20260415_134042_0.db3' for READ_ONLY.
+Traceback (most recent call last):
+  File "/home/unitree/ros2_ws/export_pointcloud_video.py", line 155, in <module>
+    main()
+  File "/home/unitree/ros2_ws/export_pointcloud_video.py", line 137, in main
+    frames, stamps = _extract_frames(bag_dir, args.topic)
+  File "/home/unitree/ros2_ws/export_pointcloud_video.py", line 54, in _extract_frames
+    pts = _pc2_xyz(msg)
+  File "/home/unitree/ros2_ws/export_pointcloud_video.py", line 38, in _pc2_xyz
+    if not all(k in pc.dtype.names for k in ("x", "y", "z")):
+  File "/home/unitree/ros2_ws/export_pointcloud_video.py", line 38, in <genexpr>
+    if not all(k in pc.dtype.names for k in ("x", "y", "z")):
+AttributeError: 'dict' object has no attribute 'dtype'

@@ -1,0 +1,6 @@
+/src/
+/build/
+/install/
+/log/
+*.mp4
+*.db3 

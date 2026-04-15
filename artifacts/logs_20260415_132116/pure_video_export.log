@@ -1,0 +1,3 @@
+[INFO] [1776230512.820953791] [rosbag2_storage]: Opened database '/home/unitree/ros2_ws/artifacts/real_chain_20260415_132116/real_chain_20260415_132116_0.db3' for READ_ONLY.
+Saved pure elevation-map video: /home/unitree/ros2_ws/artifacts/real_chain_20260415_132116_elevation.mp4
+Frames: 36, fps: 1.00, size: 200x200

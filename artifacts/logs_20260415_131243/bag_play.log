@@ -1,0 +1,8 @@
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1776229997.649761948] [rosbag2_storage]: Opened database '/home/unitree/ros2_ws/artifacts/real_chain_20260415_131243/real_chain_20260415_131243_0.db3' for READ_ONLY.
+[INFO] [1776229997.649897952] [rosbag2_player]: Set rate to 1
+[INFO] [1776229997.658827874] [rosbag2_player]: Adding keyboard callbacks.
+[INFO] [1776229997.658945605] [rosbag2_player]: Press SPACE for Pause/Resume
+[INFO] [1776229997.658971814] [rosbag2_player]: Press CURSOR_RIGHT for Play Next Message
+[INFO] [1776229997.658992263] [rosbag2_player]: Press CURSOR_UP for Increase Rate 10%
+[INFO] [1776229997.659010055] [rosbag2_player]: Press CURSOR_DOWN for Decrease Rate 10%
+[INFO] [1776229997.659751069] [rosbag2_storage]: Opened database '/home/unitree/ros2_ws/artifacts/real_chain_20260415_131243/real_chain_20260415_131243_0.db3' for READ_ONLY.

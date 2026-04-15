@@ -1,0 +1,20 @@
+[INFO] [1776235578.337965318] [livox_driver_node]: Livox Ros Driver2 Version: 1.2.6
+[INFO] [1776235578.338775445] [livox_driver_node]: Data Source is raw lidar.
+[INFO] [1776235578.338828662] [livox_driver_node]: Config file : /home/unitree/ros2_ws/src/livox_ros_driver2/config/MID360_config.json
+LdsLidar *GetInstance
+config lidar type: 8
+successfully parse base config, counts: 1
+[INFO] [1776235578.343178827] [livox_driver_node]: Init lds lidar success!
+GetFreeIndex key:livox_lidar_2021370048.
+Init queue, real query size:16.
+Lidar[0] storage queue size: 10
+set pcl data type, handle: 2021370048, data type: 1
+set scan pattern, handle: 2021370048, scan pattern: 0
+begin to change work mode to 'Normal', handle: 2021370048
+successfully set data type, handle: 2021370048, set_bit: 2
+successfully set pattern mode, handle: 2021370048, set_bit: 0
+successfully set lidar attitude, ip: 192.168.123.120
+successfully change work mode, handle: 2021370048
+successfully enable Livox Lidar imu, ip: 192.168.123.120
+[INFO] [1776235581.343592383] [livox_driver_node]: livox/imu publish use imu format
+[INFO] [1776235581.346178673] [livox_driver_node]: livox/lidar publish use PointCloud2 format

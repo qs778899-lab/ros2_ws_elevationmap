@@ -1,0 +1,11 @@
+WARNING: topic [/elevation_mapping_node/elevation_map_raw] does not appear to be published yet
+average rate: 5.130
+	min: 0.103s max: 0.289s std dev: 0.05773s window: 6
+average rate: 4.614
+	min: 0.103s max: 0.422s std dev: 0.07870s window: 11
+average rate: 4.722
+	min: 0.097s max: 0.422s std dev: 0.07517s window: 16
+average rate: 4.784
+	min: 0.094s max: 0.422s std dev: 0.07342s window: 21
+average rate: 4.822
+	min: 0.092s max: 0.422s std dev: 0.07240s window: 26
